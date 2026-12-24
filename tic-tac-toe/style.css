@@ -1,0 +1,22 @@
+/* Colours and fonts. Change these to give the game a new theme. */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ffffff;
+  color: #111111;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 8px;
+  justify-content: center;
+}
+
+#board button {
+  height: 90px;
+  font-size: 44px;
+  background: #eeeeee;
+  color: #111111;
+  border: 2px solid #555555;
+}
