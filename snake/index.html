@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Snake</h1>
+  <p>Use the arrow keys, or the buttons, to eat the food. Don't hit the walls or yourself. To play again, reload the page.</p>
+  <p id="message" role="status">Press an arrow to start</p>
+  <div id="board" aria-label="Snake board"></div>
+  <div id="controls">
+    <button data-direction="left" aria-label="Left">←</button>
+    <button data-direction="up" aria-label="Up">↑</button>
+    <button data-direction="down" aria-label="Down">↓</button>
+    <button data-direction="right" aria-label="Right">→</button>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

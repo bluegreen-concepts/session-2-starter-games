@@ -1,0 +1,35 @@
+/* Colours and fonts. Change these to give the game a new theme. */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ffffff;
+  color: #111111;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(15, 20px);
+  width: 300px;
+  margin: 0 auto 16px;
+  border: 2px solid #555555;
+}
+
+.square {
+  height: 20px;
+  background: #eeeeee;
+}
+
+.snake {
+  background: #1b6e3c;
+}
+
+.food {
+  background: #c62828;
+  border-radius: 50%;
+}
+
+#controls button {
+  width: 56px;
+  height: 48px;
+  font-size: 22px;
+}
